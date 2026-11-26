@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Jasmin Krhan, a senior C#/.NET developer specializing in Azure cloud and full-stack software."
+      data-i18n-description="metaDescription"
+    />
+    <title>Jasmin Krhan | Senior .NET Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation" data-i18n-aria-label="navLabel">
+        <a class="brand" href="#top" aria-label="Jasmin Krhan — back to top" data-i18n-aria-label="backToTop">JK<span>.</span></a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">
+          <span class="sr-only" data-i18n="menuToggle">Toggle navigation</span>
+          <span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#about" data-i18n="navAbout">About</a>
+          <a href="#story" data-i18n="navStory">My story</a>
+          <a href="#experience" data-i18n="navExperience">Experience</a>
+          <a href="#projects" data-i18n="navProjects">Projects</a>
+          <a class="nav-cta" href="mailto:jasmin.krhan@gmail.com" data-i18n="navContact">Let's talk</a>
+          <label class="sr-only" for="language-select" data-i18n="languageSelectorLabel">Select language</label>
+          <select class="language-select" id="language-select" aria-label="Select language" data-i18n-aria-label="languageSelectorLabel">
+            <option value="en">English</option>
+            <option value="sv">Svenska</option>
+            <option value="bs">Bosanski</option>
+          </select>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero container">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> <span data-i18n="heroRole">Senior C# / .NET developer · Azure cloud · Full-stack</span></p>
+          <h1><span data-i18n="heroTitleFirst">Engineering reliable systems,</span><br /><em data-i18n="heroTitleSecond">from cloud to AI.</em></h1>
+          <p class="hero-intro" data-i18n="heroIntro">
+            I'm Jasmin, a senior developer with 10+ years of experience building
+            business-critical software, Azure solutions, and AI systems — including
+            RAG applications, agentic workflows, and MCP servers. Based in Mostar,
+            Bosnia and Herzegovina.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects"><span data-i18n="heroProjects">Explore my work</span> <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#about" data-i18n="heroAbout">More about me</a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Abstract illustration of a mountain trail" data-i18n-aria-label="heroArtAlt">
+          <div class="sun"></div>
+          <div class="ridge ridge-back"></div>
+          <div class="ridge ridge-front"></div>
+          <div class="trail"></div>
+          <div class="trail-dot trail-dot-one"></div>
+          <div class="trail-dot trail-dot-two"></div>
+        </div>
+      </section>
+
+      <section class="about container section" id="about">
+        <div class="section-heading">
+          <p class="section-label" data-i18n="aboutLabel">01 / About</p>
+          <h2 data-i18n="aboutHeading">A little about me</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p class="lead" data-i18n="aboutLead">
+              I build dependable C#/.NET systems and practical AI experiences —
+              from retrieval-augmented generation (RAG) to agents and MCP servers.
+            </p>
+            <p data-i18n="aboutBody">
+              Over 10+ years, I've delivered full-stack systems for enterprise
+              and government clients. More recently, I've built a document-grounded
+              RAG assistant, agentic support-ticket workflows with human approval,
+              and MCP servers that give agents useful tools. I enjoy taking ideas
+              from architecture through to a working product. Outside work, I run
+              ultramarathons and have finished three 100-mile races.
+            </p>
+          </div>
+          <div class="about-note">
+            <img
+              class="about-image"
+              src="assets/visin-summit.jpg"
+              alt="Mountain summit at Visin, 1,842 meters, with a mountain range in the background"
+              data-i18n-alt="summitAlt"
+            />
+            <div class="mountain-mark" aria-hidden="true">
+              <svg viewBox="0 0 120 70" role="img">
+                <path d="M8 62 45 18l16 19 15-24 36 49H8Z" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="m45 18 16 19 15-24M55 29l6 8 8-4" fill="none" stroke="currentColor" stroke-width="2" />
+              </svg>
+            </div>
+            <p><span data-i18n="outsideWork">Outside work</span><span data-i18n="ultraRunning">Ultrarunning · three 100-mile races finished</span></p>
+          </div>
+        </div>
+
+        <div class="skills" aria-label="Skills" data-i18n-aria-label="skillsLabel">
+          <span>C# / .NET</span>
+          <span>ASP.NET Core</span>
+          <span>Azure Functions</span>
+          <span>Azure Service Bus</span>
+          <span>Azure DevOps</span>
+          <span>Angular</span>
+          <span>React</span>
+          <span>TypeScript</span>
+          <span>Entity Framework</span>
+          <span>SQL Server</span>
+          <span>PostgreSQL</span>
+          <span>REST APIs</span>
+          <span>Terraform</span>
+          <span>Bicep</span>
+          <span>Retrieval-Augmented Generation (RAG)</span>
+          <span data-i18n="skillAiAgents">AI Agents</span>
+          <span data-i18n="skillAgenticWorkflows">Agentic Workflows</span>
+          <span data-i18n="skillMcpServers">MCP Servers</span>
+          <span>Microsoft Agent Framework</span>
+          <span>OpenAI Tool Calling</span>
+        </div>
+        <p class="language-note"><strong data-i18n="languagesLabel">Languages:</strong> <span data-i18n="languagesList">Bosnian, English, and Swedish — fluent</span></p>
+      </section>
+
+      <section class="story section" id="story">
+        <div class="container story-inner">
+          <div class="story-copy">
+            <p class="section-label" data-i18n="storyLabel">02 / My story</p>
+            <h2 data-i18n="storyHeading">From Sweden to Mostar</h2>
+            <p data-i18n="storyBody">
+              I've spent most of my life in Sweden and later moved to Mostar,
+              Bosnia and Herzegovina.
+            </p>
+            <p class="citizenship" data-i18n="citizenship">I am an EU citizen.</p>
+          </div>
+          <img
+            class="story-image"
+            src="assets/mostar.jpg"
+            alt="Stari Most bridge spanning the Neretva river in Mostar, Bosnia and Herzegovina"
+            data-i18n-alt="storyImageAlt"
+          />
+        </div>
+      </section>
+
+      <section class="experience container section" id="experience">
+        <div class="section-heading">
+          <p class="section-label" data-i18n="experienceLabel">03 / Experience</p>
+          <h2 data-i18n="experienceHeading">Enterprise software, delivered</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <p class="timeline-date">Aug 2025 — Aug 2026</p>
+            <div>
+              <h3 data-i18n="roleSandvik">Senior Full-Stack Software Developer</h3>
+              <p class="timeline-place" data-i18n="placeSandvik">Sandvik · Contract through Zendev</p>
+              <p data-i18n="workSandvik">Delivered and evolved features for a customer-facing web application across the C#/.NET and Angular stack.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <p class="timeline-date">Sep 2024 — Jun 2025</p>
+            <div>
+              <h3 data-i18n="roleIkea">Senior Software Developer</h3>
+              <p class="timeline-place" data-i18n="placeIkea">Inter IKEA Group · Contract through Zendev</p>
+              <p data-i18n="workIkea">Built event-driven integration services with Azure Functions and Service Bus to enable reliable communication between systems.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <p class="timeline-date">Oct 2022 — Jan 2024</p>
+            <div>
+              <h3 data-i18n="roleConsultant">Consultant / System Developer</h3>
+              <p class="timeline-place">Sectra AB</p>
+              <p data-i18n="workSectra">Delivered requirements analysis, development, testing, and troubleshooting for cybersecurity and secure-communications products.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <p class="timeline-date">Oct 2021 — Mar 2022</p>
+            <div>
+              <h3 data-i18n="roleDeveloper">Software Developer</h3>
+              <p class="timeline-place">Siemens Energy · Jasmin Krhan IT-Konsult AB</p>
+              <p data-i18n="workSiemens">Owned the architecture and delivery of a system replacing a legacy Excel-based process, including its SQL Server data model, .NET backend, and Angular frontend.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <p class="timeline-date">Oct 2019 — Oct 2022</p>
+            <div>
+              <h3 data-i18n="roleSystemDeveloper">System Developer</h3>
+              <p class="timeline-place" data-i18n="placeTransportstyrelsen">Transportstyrelsen · Swedish Transport Agency</p>
+              <p data-i18n="workTransportstyrelsen">Maintained and developed ASP.NET Core APIs and Blazor applications across multiple production systems, and ran CI/CD automation in Azure DevOps.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <p class="timeline-date">Sep 2018 — Sep 2019</p>
+            <div>
+              <h3 data-i18n="roleSystemDeveloper">System Developer</h3>
+              <p class="timeline-place">Gaia System AB · Holmen AB and Rejmes Bil AB</p>
+              <p data-i18n="workGaia">Built Azure-hosted APIs and data orchestration for BI, and an internal application supporting the vehicle sales workflow.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <p class="timeline-date">Sep 2015 — Dec 2018</p>
+            <div>
+              <h3 data-i18n="roleConsultant">Consultant / System Developer</h3>
+              <p class="timeline-place">Exsitec AB · Dafo Brand AB, Visma Business / MediusFlow XI</p>
+              <p data-i18n="workExsitec">Developed cloud-hosted compliance systems, REST APIs, and customer integrations using .NET, Angular, and SQL Server.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <p class="timeline-date">2009 — 2015</p>
+            <div>
+              <h3 data-i18n="educationDegree">B.Sc. Computer Science</h3>
+              <p class="timeline-place" data-i18n="placeUniversity">Linköping University · Sweden</p>
+              <p data-i18n="educationDescription">Studied computer science in Linköping, Sweden.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="projects section" id="projects">
+        <div class="container">
+          <div class="section-heading projects-heading">
+            <div>
+              <p class="section-label" data-i18n="projectsLabel">04 / Projects</p>
+              <h2 data-i18n="projectsHeading">Selected work</h2>
+            </div>
+            <a class="text-link" href="https://github.com/mostarac90" target="_blank" rel="noreferrer"><span data-i18n="viewGithub">View GitHub</span> <span>↗</span></a>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card project-card-featured">
+              <div class="project-preview preview-one">
+                <div class="preview-window">
+                  <div class="preview-bar"><i></i><i></i><i></i></div>
+                  <img
+                      class="project-image"
+                      src="assets/knowledgecopilot.png"
+                      alt="KnowledgeCopilot ask page, with document upload steps and a question form"
+                      data-i18n-alt="knowledgeCopilotAlt"
+                  />
+                </div>
+              </div>
+              <div class="project-info">
+                <p class="project-number">01</p>
+                <h3><a href="https://github.com/mostarac90/KnowledgeCopilot" target="_blank" rel="noreferrer">KnowledgeCopilot ↗</a></h3>
+                <p data-i18n="projectKnowledge">An AI assistant that answers questions about uploaded PDFs using document search and retrieval-augmented generation.</p>
+                <div class="tags"><span>.NET 10</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span><span>pgvector</span></div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-preview preview-two">
+                <div class="phone">
+                  <div class="phone-notch"></div>
+                  <div class="phone-screen">
+                    <span data-i18n="previewGreeting">Good morning</span>
+                    <b data-i18n="previewReady">Ready to move?</b>
+                    <div class="phone-card"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <p class="project-number">02</p>
+                <h3><a href="https://github.com/mostarac90/eLearning" target="_blank" rel="noreferrer">EasyLearning ↗</a></h3>
+                <p data-i18n="projectElearning">A course management app where users can sign in, create courses, and browse learning content.</p>
+                <div class="tags"><span>React</span><span>TypeScript</span><span>Node.js</span><span>Express</span><span>MongoDB</span></div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-preview preview-three">
+                <div class="terminal">
+                  <div class="terminal-bar"><i></i><i></i><i></i></div>
+                  <p><span>➜</span> portfolio <b>git status</b></p>
+                  <p>On branch <b>main</b></p>
+                  <p><em>3 projects shipped</em></p>
+                </div>
+              </div>
+              <div class="project-info">
+                <p class="project-number">03</p>
+                <h3><a href="https://github.com/mostarac90/AiAgent" target="_blank" rel="noreferrer">AgentFlow ↗</a></h3>
+                <p data-i18n="projectAgentFlow">An AI support-ticket investigator that gathers context with MCP tools and pauses for human approval before escalation.</p>
+                <div class="tags"><span>.NET 10</span><span data-i18n="tagAgentWorkflows">Agent workflows</span><span>MCP</span><span>React</span><span>TypeScript</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact container" id="contact">
+        <p class="section-label" data-i18n="contactLabel">05 / Contact</p>
+        <h2><span data-i18n="contactHeading">Have a project in mind?</span><br /><em data-i18n="contactEmphasis">Let's build it together.</em></h2>
+        <a class="button button-primary" href="mailto:jasmin.krhan@gmail.com">jasmin.krhan@gmail.com <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Jasmin Krhan. <span data-i18n="footerNote">Built with intention.</span></p>
+        <div class="social-links">
+          <a href="https://github.com/mostarac90" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/jasmin-krhan-031a84b1/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
